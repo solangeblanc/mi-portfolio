@@ -140,9 +140,13 @@ function ProjectMedia({ project }: { project: Project }) {
 
 export function App() {
   const [darkMode, setDarkMode] = useState<boolean>(() => {
-    const saved = localStorage.getItem('theme');
-    if (saved) return saved === 'dark';
-    return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
+    try {
+      const saved = window.localStorage.getItem('theme');
+      if (saved) return saved === 'dark';
+      return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
+    } catch {
+      return false;
+    }
   });
   const [activeSection, setActiveSection] = useState<ActiveSection>('projects');
   const [selectedCategory, setSelectedCategory] = useState<ProjectCategory>('all');
@@ -154,10 +158,13 @@ export function App() {
     const root = document.documentElement;
     if (darkMode) {
       root.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
     } else {
       root.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
+    }
+    try {
+      window.localStorage.setItem('theme', darkMode ? 'dark' : 'light');
+    } catch {
+      // Ignorar si localStorage no está disponible
     }
   }, [darkMode]);
 
