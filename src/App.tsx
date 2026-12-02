@@ -199,7 +199,7 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-stone-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
-      <div className="mx-auto flex min-h-screen max-w-5xl flex-col px-5 py-8 sm:px-8">
+      <div className="mx-auto flex min-h-screen max-w-7xl flex-col px-6 py-8 sm:px-10">
         <header className="mb-10 flex flex-col items-center gap-4 border-b border-amber-500/25 pb-6 sm:flex-row sm:justify-between">
           <a
             href="#top"
@@ -252,7 +252,7 @@ export function App() {
         <main className="flex-1">
           {activeSection === 'projects' && (
             <section>
-              <div className="mb-8">
+              <div className="mb-9 flex flex-col items-center text-center">
                 <h1 className="mb-2 text-3xl font-bold tracking-tight text-amber-700 dark:text-amber-400 sm:text-4xl">
                   Proyectos
                 </h1>
@@ -261,7 +261,7 @@ export function App() {
                   móviles.
                 </p>
 
-                <div className="mt-6 flex flex-wrap items-center gap-2">
+                <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
                   {(Object.keys(CATEGORY_LABELS) as ProjectCategory[]).map((category) => {
                     const active = selectedCategory === category;
                     return (
@@ -269,7 +269,7 @@ export function App() {
                         key={category}
                         type="button"
                         onClick={() => setSelectedCategory(category)}
-                        className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition sm:text-sm ${
+                        className={`rounded-full px-4 py-1.5 text-xs font-medium transition sm:text-sm ${
                           active
                             ? 'bg-amber-500 text-slate-950 dark:bg-amber-400 dark:text-slate-950'
                             : 'border border-amber-500/35 bg-white text-amber-800 hover:bg-amber-500/10 dark:border-amber-400/35 dark:bg-slate-900 dark:text-amber-300 dark:hover:bg-amber-400/10'
@@ -282,7 +282,7 @@ export function App() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {filteredProjects.map((project) => (
                   <article
                     key={project.id}
@@ -306,7 +306,7 @@ export function App() {
                     </div>
 
                     <div>
-                      <div className="mb-4 flex flex-wrap gap-1.5">
+                      <div className={project.demoUrl ? 'mb-4 flex flex-wrap gap-1.5' : 'flex flex-wrap gap-1.5'}>
                         {project.tags.map((tag) => (
                           <span
                             key={tag}
@@ -317,14 +317,16 @@ export function App() {
                         ))}
                       </div>
 
-                      <a
-                        href={project.demoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-amber-400 dark:bg-amber-400 dark:text-slate-950 dark:hover:bg-amber-300"
-                      >
-                        {project.ctaLabel ?? 'Ver proyecto'}
-                      </a>
+                      {project.demoUrl && (
+                        <a
+                          href={project.demoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center justify-center rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-amber-400 dark:bg-amber-400 dark:text-slate-950 dark:hover:bg-amber-300"
+                        >
+                          {project.ctaLabel ?? 'Ver proyecto'}
+                        </a>
+                      )}
                     </div>
                   </article>
                 ))}
@@ -333,7 +335,7 @@ export function App() {
           )}
 
           {activeSection === 'about' && (
-            <section className="max-w-2xl">
+            <section className="mx-auto max-w-2xl text-center">
               <h1 className="mb-4 text-3xl font-bold tracking-tight text-amber-700 dark:text-amber-400">
                 Sobre mí
               </h1>
@@ -350,7 +352,7 @@ export function App() {
           )}
 
           {activeSection === 'contact' && (
-            <section className="max-w-xl">
+            <section className="mx-auto max-w-xl text-center">
               <h1 className="mb-3 text-3xl font-bold tracking-tight text-amber-700 dark:text-amber-400">
                 Contacto
               </h1>
@@ -358,7 +360,7 @@ export function App() {
                 ¿Querés consultarme por algún proyecto, colaboración o desarrollo? Escribime por
                 correo:
               </p>
-              <div className="flex flex-wrap items-center gap-3">
+              <div className="flex flex-wrap items-center justify-center gap-3">
                 <a
                   href={`mailto:${email}`}
                   className="inline-flex items-center justify-center rounded-xl bg-amber-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-400 dark:bg-amber-400 dark:text-slate-950 dark:hover:bg-amber-300"

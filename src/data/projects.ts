@@ -11,8 +11,9 @@ export interface Project {
   mediaSrc: string;
   gallery?: string[];
   galleryCaptions?: string[];
-  demoUrl: string;
+  demoUrl?: string;
   ctaLabel?: string;
+  statusNote?: string;
 }
 
 export const PROJECTS: Project[] = [
@@ -142,7 +143,5 @@ export const PROJECTS: Project[] = [
       'Pantalla 3',
       'Pantalla 4',
     ],
-    demoUrl: 'https://github.com/solangeblanc',
-    ctaLabel: 'Ver proyecto',
   },
 ];
