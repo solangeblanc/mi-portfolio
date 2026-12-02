@@ -11,6 +11,48 @@ const CATEGORY_LABELS: Record<ProjectCategory, string> = {
   mobile: 'Móvil',
 };
 
+function SunIcon({ className = 'h-4 w-4' }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2" />
+      <path d="M12 20v2" />
+      <path d="m4.93 4.93 1.41 1.41" />
+      <path d="m17.66 17.66 1.41 1.41" />
+      <path d="M2 12h2" />
+      <path d="M20 12h2" />
+      <path d="m6.34 17.66-1.41 1.41" />
+      <path d="m19.07 4.93-1.41 1.41" />
+    </svg>
+  );
+}
+
+function MoonIcon({ className = 'h-4 w-4' }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+    </svg>
+  );
+}
+
 function CopyIcon({ className = 'h-4 w-4' }: { className?: string }) {
   return (
     <svg
@@ -241,10 +283,11 @@ export function App() {
             <button
               type="button"
               onClick={() => setDarkMode((prev) => !prev)}
-              aria-label="Cambiar tema claro u oscuro"
-              className="rounded-lg border border-amber-500/40 px-3 py-1.5 text-sm font-medium text-amber-800 transition hover:bg-amber-500/10 dark:border-amber-400/40 dark:text-amber-300 dark:hover:bg-amber-400/10"
+              aria-label={darkMode ? 'Activar modo claro' : 'Activar modo oscuro'}
+              title={darkMode ? 'Activar modo claro' : 'Activar modo oscuro'}
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-amber-500/40 text-amber-800 transition hover:bg-amber-500/10 dark:border-amber-400/40 dark:text-amber-300 dark:hover:bg-amber-400/10"
             >
-              {darkMode ? 'Modo claro' : 'Modo oscuro'}
+              {darkMode ? <SunIcon className="h-4 w-4" /> : <MoonIcon className="h-4 w-4" />}
             </button>
           </nav>
         </header>
@@ -306,7 +349,11 @@ export function App() {
                     </div>
 
                     <div>
-                      <div className={project.demoUrl ? 'mb-4 flex flex-wrap gap-1.5' : 'flex flex-wrap gap-1.5'}>
+                      <div
+                        className={
+                          project.demoUrl ? 'mb-4 flex flex-wrap gap-1.5' : 'flex flex-wrap gap-1.5'
+                        }
+                      >
                         {project.tags.map((tag) => (
                           <span
                             key={tag}
