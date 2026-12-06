@@ -9,6 +9,8 @@ const CATEGORY_LABELS: Record<ProjectCategory, string> = {
   'games-2d': 'Juegos 2D',
   web: 'Web & Apps',
   mobile: 'Móvil',
+  blender: 'Blender',
+  'vanilla-js': 'Vanilla JS',
 };
 
 function SunIcon({ className = 'h-4 w-4' }: { className?: string }) {
@@ -98,6 +100,8 @@ function ProjectMedia({ project }: { project: Project }) {
   }, [project.id, images.length]);
 
   const isMobile = project.category === 'mobile';
+  const isCompactShowcase =
+    project.category === 'blender' || project.category === 'vanilla-js';
   const hasCarousel = images.length > 1;
   const currentSrc = images[index] ?? project.mediaSrc;
   const currentCaption = project.galleryCaptions?.[index];
@@ -116,7 +120,9 @@ function ProjectMedia({ project }: { project: Project }) {
         className={`relative overflow-hidden rounded-xl border border-amber-500/25 ${
           isMobile
             ? 'flex h-64 items-center justify-center bg-slate-100/90 p-3 dark:bg-slate-900/90'
-            : 'aspect-video bg-slate-100 dark:bg-slate-900'
+            : isCompactShowcase
+              ? 'flex aspect-video items-center justify-center bg-slate-100/90 p-4 dark:bg-slate-900/90'
+              : 'aspect-video bg-slate-100 dark:bg-slate-900'
         }`}
       >
         <img
@@ -126,7 +132,9 @@ function ProjectMedia({ project }: { project: Project }) {
           className={
             isMobile
               ? 'h-full w-auto max-w-full rounded-lg object-contain shadow-sm'
-              : 'h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]'
+              : isCompactShowcase
+                ? 'max-h-40 w-auto max-w-[75%] rounded-lg object-contain transition-transform duration-300 group-hover:scale-[1.03]'
+                : 'h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]'
           }
         />
 
