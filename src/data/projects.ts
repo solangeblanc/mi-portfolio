@@ -1,4 +1,11 @@
-export type ProjectCategory = 'all' | 'games-2d' | 'games-3d' | 'web' | 'mobile';
+export type ProjectCategory =
+  | 'all'
+  | 'games-2d'
+  | 'games-3d'
+  | 'blender'
+  | 'web'
+  | 'mobile'
+  | 'vanilla-js';
 
 export interface Project {
   id: string;
@@ -17,6 +24,7 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
+  // --- 2026 ---
   {
     id: 'casa-futurista',
     title: 'Casa Futurista',
@@ -30,6 +38,80 @@ export const PROJECTS: Project[] = [
     demoUrl: 'https://solblanc1978.itch.io/prototipo-de-casa-futurista',
     ctaLabel: 'Jugar',
   },
+  {
+    id: 'tienda-camisetas',
+    title: 'Tienda de Camisetas',
+    year: '2026',
+    category: 'web',
+    summary:
+      'Prototipo de tienda web enfocada en indumentaria y básquet, con catálogo visual y navegación clara.',
+    tags: ['Web', 'E-commerce', 'GitHub Pages'],
+    mediaType: 'image',
+    mediaSrc: './media/basquet.png',
+    demoUrl: 'https://solangeblanc.github.io/tienda_de_camisetas/#',
+    ctaLabel: 'Visitar sitio',
+  },
+  {
+    id: 'armonia-reiki',
+    title: 'Armonía · Gestión Terapéutica',
+    year: '2026',
+    category: 'web',
+    summary:
+      'Aplicación de escritorio para gestión de consultantes, historial de sesiones (Reiki, Tarot, Flores de Bach), exportación PDF, WhatsApp Web y respaldo local en la nube.',
+    tags: ['Python', 'CustomTkinter', 'Supabase SQL', 'FPDF'],
+    mediaType: 'image',
+    mediaSrc: './media/armonia.jpg',
+    demoUrl: 'https://github.com/solangeblanc/Armonia_reiki_a_distancia.git',
+    ctaLabel: 'Ver repositorio',
+  },
+  {
+    id: 'app-movil',
+    title: 'App Móvil',
+    year: '2026',
+    category: 'mobile',
+    summary:
+      'Aplicación móvil con navegación por pantallas, registro de datos y vista detallada.',
+    tags: ['Mobile', 'UI/UX', 'App'],
+    mediaType: 'image',
+    mediaSrc: './media/colon1.jpeg',
+    gallery: [
+      './media/colon1.jpeg',
+      './media/colon2.jpeg',
+      './media/colon3.jpeg',
+      './media/colon4.jpeg',
+    ],
+    galleryCaptions: [
+      'Pantalla 1',
+      'Pantalla 2',
+      'Pantalla 3',
+      'Pantalla 4',
+    ],
+  },
+  {
+    id: 'hamburguesas-blender',
+    title: 'Hamburguesas 3D en Blender',
+    year: '2026',
+    category: 'blender',
+    summary:
+      'Modelado 3D, materiales, iluminación y renders de hamburguesas desarrollados en Blender.',
+    tags: ['Blender', 'Modelado 3D', 'Render'],
+    mediaType: 'image',
+    mediaSrc: './media/hamburguesa1.jpg',
+    gallery: [
+      './media/hamburguesa1.jpg',
+      './media/hamburguesa2.jpg',
+      './media/hamburguesa3.jpg',
+      './media/hamburguesa4.jpg',
+    ],
+    galleryCaptions: [
+      'Imagen 1',
+      'Imagen 2',
+      'Imagen 3',
+      'Imagen 4',
+    ],
+  },
+
+  // --- 2025 ---
   {
     id: 'robotino',
     title: 'Robotino: El Mecatrón Perdido',
@@ -70,32 +152,6 @@ export const PROJECTS: Project[] = [
     ctaLabel: 'Visitar sitio',
   },
   {
-    id: 'tienda-camisetas',
-    title: 'Tienda de Camisetas',
-    year: '2026',
-    category: 'web',
-    summary:
-      'Prototipo de tienda web enfocada en indumentaria y básquet, con catálogo visual y navegación clara.',
-    tags: ['Web', 'E-commerce', 'GitHub Pages'],
-    mediaType: 'image',
-    mediaSrc: './media/basquet.png',
-    demoUrl: 'https://solangeblanc.github.io/tienda_de_camisetas/#',
-    ctaLabel: 'Visitar sitio',
-  },
-  {
-    id: 'armonia-reiki',
-    title: 'Armonía · Gestión Terapéutica',
-    year: '2026',
-    category: 'web',
-    summary:
-      'Aplicación de escritorio para gestión de consultantes, historial de sesiones (Reiki, Tarot, Flores de Bach), exportación PDF, WhatsApp Web y respaldo local en la nube.',
-    tags: ['Python', 'CustomTkinter', 'Supabase SQL', 'FPDF'],
-    mediaType: 'image',
-    mediaSrc: './media/armonia.jpg',
-    demoUrl: 'https://github.com/solangeblanc/Armonia_reiki_a_distancia.git',
-    ctaLabel: 'Ver repositorio',
-  },
-  {
     id: 'taller-simulacion',
     title: 'Taller de Simulación',
     year: '2025',
@@ -121,27 +177,71 @@ export const PROJECTS: Project[] = [
     demoUrl: 'https://github.com/solangeblanc/turnero_estetica',
     ctaLabel: 'Ver repositorio',
   },
+
+  // --- 2023 (Mini Apps Vanilla JS) ---
   {
-    id: 'app-movil',
-    title: 'App Móvil',
-    year: '2026',
-    category: 'mobile',
+    id: 'pomodoro-js',
+    title: 'PomodoroJs',
+    year: '2023',
+    category: 'vanilla-js',
     summary:
-      'Aplicación móvil con navegación por pantallas, registro de datos y vista detallada.',
-    tags: ['Mobile', 'UI/UX', 'App'],
+      'Temporizador de productividad desarrollado en Vanilla JS con bloques de enfoque de 25 minutos, descansos cortos y largos, seguimiento de ciclos y lista de tareas.',
+    tags: ['Vanilla JS', 'HTML5', 'CSS3', 'Productividad'],
     mediaType: 'image',
-    mediaSrc: './media/colon1.jpeg',
-    gallery: [
-      './media/colon1.jpeg',
-      './media/colon2.jpeg',
-      './media/colon3.jpeg',
-      './media/colon4.jpeg',
-    ],
-    galleryCaptions: [
-      'Pantalla 1',
-      'Pantalla 2',
-      'Pantalla 3',
-      'Pantalla 4',
-    ],
+    mediaSrc: './media/pomodoro.png',
+    demoUrl: 'https://solangeblanc.github.io/PomodoroJs/',
+    ctaLabel: 'Probar app',
+  },
+  {
+    id: 'calculadora-js',
+    title: 'CalculadoraJs',
+    year: '2023',
+    category: 'vanilla-js',
+    summary:
+      'Calculadora interactiva hecha con Vanilla JS modular, manejo de estado en pantalla y operaciones aritméticas en tiempo real.',
+    tags: ['Vanilla JS', 'HTML5', 'CSS3', 'DOM'],
+    mediaType: 'image',
+    mediaSrc: './media/calculadora.png',
+    demoUrl: 'https://solangeblanc.github.io/CalculadoraJs/',
+    ctaLabel: 'Probar app',
+  },
+  {
+    id: 'piano-js',
+    title: 'PianoJs',
+    year: '2023',
+    category: 'vanilla-js',
+    summary:
+      'Piano virtual interactivo en Vanilla JS con teclas bicolor, reproducción de notas musicales y respuesta visual al tacto.',
+    tags: ['Vanilla JS', 'HTML5', 'CSS3', 'Audio'],
+    mediaType: 'image',
+    mediaSrc: './media/piano.png',
+    demoUrl: 'https://solangeblanc.github.io/PianoJs/',
+    ctaLabel: 'Probar app',
+  },
+  {
+    id: 'licuadora-js',
+    title: 'LicuadoraJs',
+    year: '2023',
+    category: 'vanilla-js',
+    summary:
+      'Aplicación interactiva en Vanilla JS con animaciones CSS, control de encendido/apagado y efectos de sonido sincronizados.',
+    tags: ['Vanilla JS', 'HTML5', 'CSS3', 'Animación'],
+    mediaType: 'image',
+    mediaSrc: './media/licuadora.png',
+    demoUrl: 'https://solangeblanc.github.io/LicuadoraJs/',
+    ctaLabel: 'Probar app',
+  },
+  {
+    id: 'hornito-js',
+    title: 'HornitoJS',
+    year: '2023',
+    category: 'vanilla-js',
+    summary:
+      'Simulador interactivo en Vanilla JS con estados visuales dinámicos, eventos del DOM y retroalimentación sonora.',
+    tags: ['Vanilla JS', 'HTML5', 'CSS3', 'Interactivo'],
+    mediaType: 'image',
+    mediaSrc: './media/hornito.jpg',
+    demoUrl: 'https://solangeblanc.github.io/HornitoJs/',
+    ctaLabel: 'Probar app',
   },
 ];
