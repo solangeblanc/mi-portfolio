@@ -128,7 +128,7 @@ function ProjectMedia({ project }: { project: Project }) {
         <img
           src={currentSrc}
           alt={currentCaption ? `${project.title} - ${currentCaption}` : project.title}
-          loading="lazy"
+          loading="eager"
           className={
             isMobile
               ? 'h-full w-auto max-w-full rounded-lg object-contain shadow-sm'
