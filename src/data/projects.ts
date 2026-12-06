@@ -27,7 +27,7 @@ export const PROJECTS: Project[] = [
     tags: ['Unity', 'C#', '3D'],
     mediaType: 'image',
     mediaSrc: './media/casa.png',
-    demoUrl: 'https://solblanc1978.itch.io/casa-futurista',
+    demoUrl: 'https://solblanc1978.itch.io/prototipo-de-casa-futurista',
     ctaLabel: 'Jugar',
   },
   {
