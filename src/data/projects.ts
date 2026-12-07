@@ -244,4 +244,17 @@ export const PROJECTS: Project[] = [
     demoUrl: 'https://solangeblanc.github.io/HornitoJs/',
     ctaLabel: 'Probar app',
   },
+  {
+    id: 'alta-mila',
+    title: 'Alta Mila',
+    year: '2023',
+    category: 'vanilla-js',
+    summary:
+      'Sitio web frontend de catálogo y delivery con filtros por categoría, búsqueda en tiempo real, carrito lateral persistente en localStorage, cupones y selector de canal entre PedidosYa y Rappi.',
+    tags: ['Vanilla JS', 'Tailwind CSS', 'HTML5', 'localStorage'],
+    mediaType: 'image',
+    mediaSrc: './media/altaMila.png',
+    demoUrl: 'https://solangeblanc.github.io/AltaMila/',
+    ctaLabel: 'Ver repositorio',
+  },
 ];
