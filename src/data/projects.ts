@@ -257,4 +257,17 @@ export const PROJECTS: Project[] = [
     demoUrl: 'https://solangeblanc.github.io/AltaMila/',
     ctaLabel: 'Ver repositorio',
   },
+  {
+    id: 'tuttipizzas',
+    title: 'TuttiPizzas',
+    year: '2023',
+    category: 'vanilla-js',
+    summary:
+      'Landing page y catálogo interactivo de pizzería artesanal con filtros por categoría, búsqueda, notas por producto, carrito persistente en localStorage, cupones, cuentas de usuario con hash SHA-256 y consulta de eventos.',
+    tags: ['Vanilla JS', 'Bootstrap 5', 'HTML5', 'CSS3', 'localStorage'],
+    mediaType: 'image',
+    mediaSrc: './media/tuttiPizzas.png',
+    demoUrl: 'https://solangeblanc.github.io/Pizzeria/',
+    ctaLabel: 'Visitar sitio',
+  },
 ];
