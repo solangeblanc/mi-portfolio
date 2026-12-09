@@ -99,20 +99,14 @@ export const PROJECTS: Project[] = [
       'Modelado 3D, materiales, iluminación y renders desarrollados en Blender.',
     tags: ['Blender', 'Modelado 3D', 'Render', 'Shading'],
     mediaType: 'image',
-    mediaSrc: './media/hamburguesa_2.png',
+    mediaSrc: './media/hamburguesa.png',
     gallery: [
-      './media/hamburguesa_2.png',
-      './media/hamburguesa1_2.png',
-      './media/ajedrez_2.png',
-      './media/ajedrez1_2.png',
-      './media/minion,png_2.png',
+      './media/hamburguesa.png',
+      './media/hamburguesa1.png',
     ],
     galleryCaptions: [
-      'Hamburguesa con sésamo — Blender',
-      'Hamburguesa vista lateral — Blender',
-      'Ajedrez — Vista 1',
-      'Ajedrez — Vista 2',
-      'Minion 3D',
+      'Hamburguesa con sésamo — Vista superior',
+      'Hamburguesa — Vista lateral',
     ],
   },
   {
@@ -124,7 +118,7 @@ export const PROJECTS: Project[] = [
       'Conjunto de piezas de ajedrez (rey, reina, alfil, caballo, torre y peón) modelado en Fusion 360.',
     tags: ['Fusion 360', 'CAD 3D', 'Ajedrez'],
     mediaType: 'image',
-    mediaSrc: './media/ajedrez_2.png',
+    mediaSrc: './media/ajedrez.png',
   },
   {
     id: 'ajedrez-fusion-2',
@@ -135,7 +129,7 @@ export const PROJECTS: Project[] = [
       'Segunda vista de las piezas de ajedrez modeladas en Fusion 360.',
     tags: ['Fusion 360', 'CAD 3D', 'Ajedrez'],
     mediaType: 'image',
-    mediaSrc: './media/ajedrez1_2.png',
+    mediaSrc: './media/ajedrez1.png',
   },
   {
     id: 'minion-fusion',
@@ -146,7 +140,7 @@ export const PROJECTS: Project[] = [
       'Modelado 3D de personaje Minion con visor, correa y detalles en Fusion 360.',
     tags: ['Fusion 360', 'CAD 3D', 'Personaje 3D'],
     mediaType: 'image',
-    mediaSrc: './media/minion,png_2.png',
+    mediaSrc: './media/minion,png.png',
   },
 
   // --- 2025 ---
