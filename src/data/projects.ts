@@ -3,6 +3,7 @@ export type ProjectCategory =
   | 'games-2d'
   | 'games-3d'
   | 'blender'
+  | 'fusion-360'
   | 'web'
   | 'mobile'
   | 'vanilla-js';
@@ -87,28 +88,65 @@ export const PROJECTS: Project[] = [
       'Pantalla 4',
     ],
   },
+
+  // --- Modelado 3D: Blender & Fusion 360 ---
   {
     id: 'hamburguesas-blender',
     title: 'Hamburguesas 3D en Blender',
     year: '2026',
     category: 'blender',
     summary:
-      'Modelado 3D, materiales, iluminación y renders de hamburguesas desarrollados en Blender.',
-    tags: ['Blender', 'Modelado 3D', 'Render'],
+      'Modelado 3D, materiales, iluminación y renders desarrollados en Blender.',
+    tags: ['Blender', 'Modelado 3D', 'Render', 'Shading'],
     mediaType: 'image',
-    mediaSrc: './media/hamburguesa1.jpg',
+    mediaSrc: './media/hamburguesa_2.png',
     gallery: [
-      './media/hamburguesa1.jpg',
-      './media/hamburguesa2.jpg',
-      './media/hamburguesa3.jpg',
-      './media/hamburguesa4.jpg',
+      './media/hamburguesa_2.png',
+      './media/hamburguesa1_2.png',
+      './media/ajedrez_2.png',
+      './media/ajedrez1_2.png',
+      './media/minion,png_2.png',
     ],
     galleryCaptions: [
-      'Imagen 1',
-      'Imagen 2',
-      'Imagen 3',
-      'Imagen 4',
+      'Hamburguesa con sésamo — Blender',
+      'Hamburguesa vista lateral — Blender',
+      'Ajedrez — Vista 1',
+      'Ajedrez — Vista 2',
+      'Minion 3D',
     ],
+  },
+  {
+    id: 'ajedrez-fusion-1',
+    title: 'Ajedrez — Vista 1',
+    year: '2026',
+    category: 'fusion-360',
+    summary:
+      'Conjunto de piezas de ajedrez (rey, reina, alfil, caballo, torre y peón) modelado en Fusion 360.',
+    tags: ['Fusion 360', 'CAD 3D', 'Ajedrez'],
+    mediaType: 'image',
+    mediaSrc: './media/ajedrez_2.png',
+  },
+  {
+    id: 'ajedrez-fusion-2',
+    title: 'Ajedrez — Vista 2',
+    year: '2026',
+    category: 'fusion-360',
+    summary:
+      'Segunda vista de las piezas de ajedrez modeladas en Fusion 360.',
+    tags: ['Fusion 360', 'CAD 3D', 'Ajedrez'],
+    mediaType: 'image',
+    mediaSrc: './media/ajedrez1_2.png',
+  },
+  {
+    id: 'minion-fusion',
+    title: 'Minion 3D',
+    year: '2026',
+    category: 'fusion-360',
+    summary:
+      'Modelado 3D de personaje Minion con visor, correa y detalles en Fusion 360.',
+    tags: ['Fusion 360', 'CAD 3D', 'Personaje 3D'],
+    mediaType: 'image',
+    mediaSrc: './media/minion,png_2.png',
   },
 
   // --- 2025 ---
