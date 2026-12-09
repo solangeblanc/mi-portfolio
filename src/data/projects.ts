@@ -266,7 +266,7 @@ export const PROJECTS: Project[] = [
       'Landing page y catálogo interactivo de pizzería artesanal con filtros por categoría, búsqueda, notas por producto, carrito persistente en localStorage, cupones, cuentas de usuario con hash SHA-256 y consulta de eventos.',
     tags: ['Vanilla JS', 'Bootstrap 5', 'HTML5', 'CSS3', 'localStorage'],
     mediaType: 'image',
-    mediaSrc: './media/tuttiPizzas.png',
+    mediaSrc: './media/tuttiPizas.png',
     demoUrl: 'https://solangeblanc.github.io/Pizzeria/',
     ctaLabel: 'Visitar sitio',
   },
