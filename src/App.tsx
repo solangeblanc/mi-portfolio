@@ -10,6 +10,7 @@ const CATEGORY_LABELS: Record<ProjectCategory, string> = {
   web: 'Web & Apps',
   mobile: 'Móvil',
   blender: 'Blender',
+  'fusion-360': 'Fusion 360',
   'vanilla-js': 'Vanilla JS',
 };
 
