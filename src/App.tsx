@@ -5,10 +5,11 @@ type ActiveSection = 'projects' | 'about' | 'contact';
 
 const CATEGORY_LABELS: Record<ProjectCategory, string> = {
   all: 'Todos',
+  web: 'Web',
+  desktop: 'Escritorio / Python',
+  mobile: 'Móvil',
   'games-3d': 'Juegos 3D',
   'games-2d': 'Juegos 2D',
-  web: 'Web & Apps',
-  mobile: 'Móvil',
   blender: 'Blender',
   'fusion-360': 'Fusion 360',
   'vanilla-js': 'Vanilla JS',
